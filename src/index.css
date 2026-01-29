@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes spin{
+    from {
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+  .spin{
+      animation: spin 40s linear infinite;
+  }
+
+  .embla {
+  overflow: hidden;
+}
+
+.embla_container {
+  display: flex;
+}
+
+.embla_slide {
+  flex: 0 0 100%;
+}
